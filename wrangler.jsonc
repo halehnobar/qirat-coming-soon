@@ -1,0 +1,9 @@
+{
+  // Cloudflare settings for the Qirat coming soon page.
+  "name": "qirat-coming-soon",
+  "compatibility_date": "2026-12-01",
+  // The site is the plain files in ./public (no build step).
+  "assets": { "directory": "./public" },
+  // Give the page a public *.workers.dev address.
+  "workers_dev": true
+}
