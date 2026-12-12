@@ -74,7 +74,7 @@ footer p{margin:0}
 <div>
 <h1 aria-label="Qirat"><button class="q" id="q" type="button" aria-label="Show the next identity"><span class="ring" id="ring"></span><span class="tail" id="tail"></span></button><span class="letters" aria-hidden="true"><span id="letters">irat</span></span></h1>
 <div class="caption label">
-<p><b id="counter">Identity 01/06</b> — <span id="capname">Qirat, our own mark</span><small id="capspec">Grotesk 600 · Round ring · Cut tail</small></p>
+<p><b id="counter">Identity 01/06</b> — <span id="capname">Qirat, our own</span><small id="capspec">Grotesk 600 · Round ring · Cut tail</small></p>
 <div class="tabs" id="tabs" role="group" aria-label="Identities"></div>
 </div>
 </div>
@@ -100,8 +100,8 @@ footer p{margin:0}
 <a class="mail" href="mailto:hello@qirat.studio">hello@qirat.studio</a>
 </div>
 <div style="flex:1 1 200px">
-<p class="label">First project</p>
-<p style="font-size:16px;line-height:1.4"><a href="https://elegant.menu" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">elegant.menu ↗</a><br>QR menus for restaurants, bars and hotels.</p>
+<p class="label">Status</p>
+<p style="font-size:16px;line-height:1.4">Still working with clients.<br>Booking spring 2027.</p>
 </div>
 <div class="right" style="flex:1 1 200px;text-align:right">
 <p class="label">Local time</p>
@@ -115,24 +115,24 @@ footer p{margin:0}
   var SANS = "'Instrument Sans', system-ui, sans-serif";
   var SERIF = "'Instrument Serif', Georgia, serif";
   var MONO = "'Geist Mono', ui-monospace, monospace";
-  // The living Q: one letter drawn six ways. Sizes are in em of the headline.
+  // The living Q: one letter redrawn for each client. Sizes are in em of the headline.
   var IDS = [
-    { name: 'Qirat', client: 'our own mark', spec: 'Grotesk 600 · Round ring · Cut tail',
+    { name: 'Qirat', client: 'our own', spec: 'Grotesk 600 · Round ring · Cut tail',
       q: [0.8, 0.8, 0.15, '50%', 0, 0.02], tail: [0.36, 0.14, '80%', '84%', 48, '0em'],
       type: [SANS, 600, '100%', '-0.065em', 1, 'none'] },
-    { name: 'Serif', client: 'a quiet version', spec: 'Serif roman · Hairline ring · One quiet line',
+    { name: 'Vanti', client: 'digital banking', spec: 'Serif roman · Hairline ring · One quiet line',
       q: [0.76, 0.76, 0.03, '50%', 0, 0.05], tail: [0.62, 0.03, '74%', '100%', 0, '0em'],
       type: [SERIF, 400, '100%', '-0.035em', 1.12, 'none'] },
-    { name: 'Mono', client: 'a squared version', spec: 'Mono 500 · Squared ring · Block tail',
+    { name: 'Slate', client: 'collaboration platform', spec: 'Mono 500 · Squared ring · Block tail',
       q: [0.72, 0.72, 0.1, '20%', 0, 0.08], tail: [0.22, 0.22, '86%', '86%', 0, '0em'],
       type: [MONO, 500, '100%', '-0.09em', 0.7, 'none'] },
-    { name: 'Oval', client: 'a leaning version', spec: 'Serif · Leaning oval · Long sweep',
+    { name: 'Kadence', client: 'music streaming', spec: 'Serif · Leaning oval · Long sweep',
       q: [0.62, 0.8, 0.085, '50%', 16, 0.06], tail: [0.78, 0.055, '86%', '97%', -9, '1em'],
       type: [SERIF, 400, '100%', '-0.04em', 1.14, 'none'] },
-    { name: 'Condensed', client: 'a tall version', spec: 'Condensed 700 caps · Tall ring · Slash',
+    { name: 'Mono Type Co.', client: 'type foundry', spec: 'Condensed 700 caps · Tall ring · Slash',
       q: [0.5, 0.84, 0.17, '50%', 0, 0.03], tail: [0.15, 0.42, '76%', '84%', -34, '0em'],
       type: [SANS, 700, '75%', '-0.03em', 1.17, 'uppercase'] },
-    { name: 'Heavy', client: 'a bold version', spec: 'Grotesk 700 · Heavy ring · Dot',
+    { name: 'Velara Games', client: 'game studio', spec: 'Grotesk 700 · Heavy ring · Dot',
       q: [0.82, 0.82, 0.25, '50%', 0, 0.05], tail: [0.2, 0.2, '96%', '88%', 0, '0.2em'],
       type: [SANS, 700, '100%', '-0.085em', 1, 'none'] }
   ];
