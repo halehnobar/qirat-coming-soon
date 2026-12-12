@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0a09">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif&display=swap">
 <style>
 :root{--ink:#0b0a09;--paper:#f3efe6;--muted:#8f8b84;--line:rgba(243,239,230,.14)}
 *{box-sizing:border-box}
@@ -16,17 +16,32 @@
 body{margin:0;background:var(--ink);color:var(--paper);font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--paper);text-decoration:none}a:hover{color:var(--muted)}
 ::selection{background:var(--paper);color:var(--ink)}
-.page{min-height:100vh;padding:28px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.page{min-height:100vh;padding:28px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;overflow-x:clip}
 .label{font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;line-height:1.2;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 header{display:flex;flex-wrap:wrap;gap:12px 16px}
-header span{flex:1 1 200px}
+header>span{flex:1 1 200px}
 header .status{display:flex;align-items:center;justify-content:flex-end;gap:8px;color:var(--paper)}
-.dot{width:6px;height:6px;border-radius:50%;background:var(--paper)}
-main{display:flex;flex-direction:column;gap:40px}
-h1{margin:0;line-height:0}
-h1 svg{width:100%;height:auto;display:block}
-.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:32px 64px}
-.statement{flex:1 1 420px;margin:0;font-weight:500;font-size:clamp(1.9rem,4.2vw,4.2rem);line-height:1.02;letter-spacing:-.035em}
+.dot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--paper)}
+main{display:flex;flex-direction:column;gap:28px}
+h1{margin:0;font-size:clamp(4rem,30vw,40rem);line-height:1.1;height:1.1em;white-space:nowrap;font-weight:600;user-select:none;--e:cubic-bezier(.19,1,.22,1)}
+.q{position:relative;display:inline-block;vertical-align:baseline;padding:0;border:0;background:none;color:var(--paper);font:inherit;cursor:pointer;height:auto;border-radius:0;transition:width .9s var(--e),height .9s var(--e),margin .9s var(--e)}
+.q:hover{background:none}
+.ring{position:absolute;inset:0;display:block;border:.15em solid var(--paper);background:#1c1b19;transition:all .9s var(--e)}
+.tail{position:absolute;display:block;background:var(--paper);transition:all .9s var(--e)}
+.letters{position:relative;display:inline-block;vertical-align:baseline;line-height:.8;clip-path:inset(-.6em -.4em -.07em -.4em)}
+.letters span{display:block;transition:transform .8s var(--e)}
+.letters span.out{transform:translateY(118%);transition-duration:.32s}
+.caption{margin-top:12px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+.caption p{margin:0;flex:1 1 280px}
+.caption b{font-weight:400;color:var(--paper)}
+.caption small{display:block;margin-top:6px;font-size:inherit}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 20px}
+.tabs button{height:auto;min-height:32px;padding:0 0 6px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;color:var(--muted);font:inherit;letter-spacing:inherit;text-transform:inherit}
+.tabs button:hover,.tabs button[aria-pressed="true"]{color:var(--paper)}
+.tabs button[aria-pressed="true"]{border-bottom-color:var(--paper)}
+button:focus-visible{outline:1px solid var(--paper);outline-offset:4px}
+.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px 64px}
+.statement{flex:1 1 420px;margin:0;font-weight:500;font-size:clamp(1.6rem,3vw,3rem);line-height:1.04;letter-spacing:-.035em}
 .signup{flex:1 1 340px;max-width:520px}
 form{display:flex;flex-direction:column;gap:14px}
 .field{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
@@ -57,20 +72,13 @@ footer p{margin:0}
 </header>
 
 <main>
-<h1>
-<svg viewBox="6 6 304 88" fill="none" role="img" aria-label="Qirat®" color="#f3efe6">
-<defs><mask id="qcut"><rect width="100" height="100" fill="white"/><path d="M51 58 L77 92" stroke="black" stroke-width="7"/></mask></defs>
-<path d="M50 8C26.8 8 8 26.8 8 50C8 73.2 26.8 92 50 92C73.2 92 92 73.2 92 50C92 26.8 73.2 8 50 8ZM50 26.5C63 26.5 73.5 37 73.5 50C73.5 63 63 73.5 50 73.5C37 73.5 26.5 63 26.5 50C26.5 37 37 26.5 50 26.5Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" mask="url(#qcut)"/>
-<polygon points="41,56 62,56 89,91 67,91" fill="currentColor"/>
-<rect x="98" y="13" width="20" height="18" rx="4.5" fill="currentColor"/>
-<rect x="98" y="38" width="20" height="53" rx="1.5" fill="currentColor"/>
-<path d="M126 38H145V48.5C148.5 41.2 154.5 37.5 162.5 37.5C165.5 37.5 167.8 37.9 169.5 38.6L161 54.5C159.4 54.1 157.8 53.9 156 53.9C149 53.9 145 58.2 145 66.5V91H126V38Z" fill="currentColor"/>
-<path d="M196 37C178.5 37 166 49.5 166 64.5C166 79.5 178.5 92 196 92C204.5 92 211 89 215.5 84V91H234V38H215.5V45C211 40 204.5 37 196 37ZM200 53.5C209 53.5 215.5 58.2 215.5 64.5C215.5 70.8 209 75.5 200 75.5C191 75.5 184.5 70.8 184.5 64.5C184.5 58.2 191 53.5 200 53.5Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
-<path d="M247 21H266V38H281V53H266V70.5C266 75.2 268.5 77.5 274 77.5H281V91.5C277.5 92 273.5 92.2 269.5 92.2C253.5 92.2 247 84.8 247 71.5V53H239V38H247V21Z" fill="currentColor"/>
-<circle cx="297" cy="28" r="10.5" stroke="currentColor" stroke-width="2.4"/>
-<path d="M293.5 33.5V22.5H298C300.3 22.5 301.7 23.7 301.7 25.6C301.7 27.1 300.8 28.2 299.4 28.6L302.1 33.5H299.6L297.2 29H295.7V33.5H293.5ZM295.7 27.2H297.7C298.8 27.2 299.4 26.6 299.4 25.7C299.4 24.8 298.8 24.2 297.7 24.2H295.7V27.2Z" fill="currentColor"/>
-</svg>
-</h1>
+<div>
+<h1 aria-label="Qirat"><button class="q" id="q" type="button" aria-label="Show the next identity"><span class="ring" id="ring"></span><span class="tail" id="tail"></span></button><span class="letters" aria-hidden="true"><span id="letters">irat</span></span></h1>
+<div class="caption label">
+<p><b id="counter">Identity 01/06</b> — <span id="capname">Qirat, our own</span><small id="capspec">Grotesk 600 · Round ring · Cut tail</small></p>
+<div class="tabs" id="tabs" role="group" aria-label="Identities"></div>
+</div>
+</div>
 
 <div class="row">
 <p class="statement">We are redrawing our own Q. The new site is coming soon.</p>
@@ -105,6 +113,72 @@ footer p{margin:0}
 </div>
 <script>
 (function () {
+  var SANS = "'Instrument Sans', system-ui, sans-serif";
+  var SERIF = "'Instrument Serif', Georgia, serif";
+  var MONO = "'Geist Mono', ui-monospace, monospace";
+  // The living Q: one letter redrawn for each client. Sizes are in em of the headline.
+  var IDS = [
+    { name: 'Qirat', client: 'our own', spec: 'Grotesk 600 · Round ring · Cut tail',
+      q: [0.8, 0.8, 0.15, '50%', 0, 0.02], tail: [0.36, 0.14, '80%', '84%', 48, '0em'],
+      type: [SANS, 600, '100%', '-0.065em', 1, 'none'] },
+    { name: 'Vanti', client: 'digital banking', spec: 'Serif roman · Hairline ring · One quiet line',
+      q: [0.76, 0.76, 0.03, '50%', 0, 0.05], tail: [0.62, 0.03, '74%', '100%', 0, '0em'],
+      type: [SERIF, 400, '100%', '-0.035em', 1.12, 'none'] },
+    { name: 'Slate', client: 'collaboration platform', spec: 'Mono 500 · Squared ring · Block tail',
+      q: [0.72, 0.72, 0.1, '20%', 0, 0.08], tail: [0.22, 0.22, '86%', '86%', 0, '0em'],
+      type: [MONO, 500, '100%', '-0.09em', 0.7, 'none'] },
+    { name: 'Kadence', client: 'music streaming', spec: 'Serif · Leaning oval · Long sweep',
+      q: [0.62, 0.8, 0.085, '50%', 16, 0.06], tail: [0.78, 0.055, '86%', '97%', -9, '1em'],
+      type: [SERIF, 400, '100%', '-0.04em', 1.14, 'none'] },
+    { name: 'Mono Type Co.', client: 'type foundry', spec: 'Condensed 700 caps · Tall ring · Slash',
+      q: [0.5, 0.84, 0.17, '50%', 0, 0.03], tail: [0.15, 0.42, '76%', '84%', -34, '0em'],
+      type: [SANS, 700, '75%', '-0.03em', 1.17, 'uppercase'] },
+    { name: 'Velara Games', client: 'game studio', spec: 'Grotesk 700 · Heavy ring · Dot',
+      q: [0.82, 0.82, 0.25, '50%', 0, 0.05], tail: [0.2, 0.2, '96%', '88%', 0, '0.2em'],
+      type: [SANS, 700, '100%', '-0.085em', 1, 'none'] }
+  ];
+  var $ = function (id) { return document.getElementById(id); };
+  var q = $('q'), ring = $('ring'), tail = $('tail'), letters = $('letters'), tabs = $('tabs');
+  var index = -1, swap, auto;
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function setType(t) {
+    letters.style.fontFamily = t[0]; letters.style.fontWeight = t[1]; letters.style.fontStretch = t[2];
+    letters.style.letterSpacing = t[3]; letters.style.fontSize = t[4] + 'em'; letters.style.textTransform = t[5];
+  }
+  function show(i, instant) {
+    if (i === index) return;
+    index = i;
+    var id = IDS[i];
+    q.style.width = id.q[0] + 'em'; q.style.height = id.q[1] + 'em'; q.style.marginRight = id.q[5] + 'em';
+    ring.style.borderWidth = id.q[2] + 'em'; ring.style.borderRadius = id.q[3];
+    ring.style.transform = 'rotate(' + id.q[4] + 'deg)';
+    tail.style.width = id.tail[0] + 'em'; tail.style.height = id.tail[1] + 'em';
+    tail.style.left = id.tail[2]; tail.style.top = id.tail[3]; tail.style.borderRadius = id.tail[5];
+    tail.style.transform = 'translate(-50%,-50%) rotate(' + id.tail[4] + 'deg)';
+    $('counter').textContent = 'Identity ' + pad(i + 1) + '/' + pad(IDS.length);
+    $('capname').textContent = id.name + ', ' + id.client;
+    $('capspec').textContent = id.spec;
+    Array.prototype.forEach.call(tabs.children, function (b, n) { b.setAttribute('aria-pressed', n === i); });
+    clearTimeout(swap);
+    if (instant) { setType(id.type); return; }
+    letters.classList.add('out');
+    swap = setTimeout(function () { setType(id.type); letters.classList.remove('out'); }, 320);
+  }
+  function run() {
+    clearInterval(auto);
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    auto = setInterval(function () { show((index + 1) % IDS.length); }, 3800);
+  }
+  IDS.forEach(function (id, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = id.name;
+    b.addEventListener('click', function () { show(i); run(); });
+    tabs.appendChild(b);
+  });
+  q.addEventListener('click', function () { show((index + 1) % IDS.length); run(); });
+  show(0, true);
+  run();
+
   var clock = document.getElementById('clock');
   function tick() {
     clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
