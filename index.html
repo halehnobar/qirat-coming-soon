@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qirat® — coming soon</title>
+<meta name="description" content="Qirat® is a digital-first design studio. A new site is on its way.">
+<meta name="theme-color" content="#0b0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#0b0a09;--paper:#f3efe6;--muted:#8f8b84;--line:rgba(243,239,230,.14)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--paper);text-decoration:none}a:hover{color:var(--muted)}
+::selection{background:var(--paper);color:var(--ink)}
+.page{min-height:100vh;padding:28px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.label{font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;line-height:1.2;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-wrap:wrap;gap:12px 16px}
+header span{flex:1 1 200px}
+header .status{display:flex;align-items:center;justify-content:flex-end;gap:8px;color:var(--paper)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--paper)}
+main{display:flex;flex-direction:column;gap:40px}
+h1{margin:0;line-height:0}
+h1 svg{width:100%;height:auto;display:block}
+.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:32px 64px}
+.statement{flex:1 1 420px;margin:0;font-weight:500;font-size:clamp(1.9rem,4.2vw,4.2rem);line-height:1.02;letter-spacing:-.035em}
+.signup{flex:1 1 340px;max-width:520px}
+form{display:flex;flex-direction:column;gap:14px}
+.field{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+input{flex:1 1 200px;min-width:0;height:46px;padding:0;background:transparent;border:0;border-bottom:1px solid rgba(243,239,230,.4);color:var(--paper);font:500 18px 'Instrument Sans',system-ui,sans-serif;letter-spacing:-.01em}
+input::placeholder{color:var(--muted)}
+input:focus{outline:none;border-bottom-color:var(--paper)}
+button{height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--paper);background:var(--paper);color:var(--ink);font:500 15px 'Instrument Sans',system-ui,sans-serif;letter-spacing:-.01em;cursor:pointer}
+button:hover{background:transparent;color:var(--paper)}
+.thanks{margin:0;font-weight:500;font-size:22px;line-height:1.2;letter-spacing:-.02em}
+footer{display:flex;flex-wrap:wrap;gap:28px 32px;padding-top:24px;border-top:1px solid var(--line)}
+footer .label{margin:0 0 10px}
+footer p{margin:0}
+.mail{font-weight:500;font-size:clamp(1.4rem,2.4vw,2.2rem);line-height:1.1;letter-spacing:-.03em}
+.clock{font-family:'Geist Mono',ui-monospace,monospace;font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+@keyframes pulse{from{opacity:1}to{opacity:.25}}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pulse 1.2s ease-in-out infinite alternate}}
+@media (max-width:640px){.page{padding:20px}footer .right{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="label">
+<span>©2014—2026</span>
+<span>Digital-first design studio</span>
+<span>Independent &amp; remote-first</span>
+<span class="status"><span class="dot" aria-hidden="true"></span>New site in progress</span>
+</header>
+
+<main>
+<h1>
+<svg viewBox="6 6 304 88" fill="none" role="img" aria-label="Qirat®" color="#f3efe6">
+<defs><mask id="qcut"><rect width="100" height="100" fill="white"/><path d="M51 58 L77 92" stroke="black" stroke-width="7"/></mask></defs>
+<path d="M50 8C26.8 8 8 26.8 8 50C8 73.2 26.8 92 50 92C73.2 92 92 73.2 92 50C92 26.8 73.2 8 50 8ZM50 26.5C63 26.5 73.5 37 73.5 50C73.5 63 63 73.5 50 73.5C37 73.5 26.5 63 26.5 50C26.5 37 37 26.5 50 26.5Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" mask="url(#qcut)"/>
+<polygon points="41,56 62,56 89,91 67,91" fill="currentColor"/>
+<rect x="98" y="13" width="20" height="18" rx="4.5" fill="currentColor"/>
+<rect x="98" y="38" width="20" height="53" rx="1.5" fill="currentColor"/>
+<path d="M126 38H145V48.5C148.5 41.2 154.5 37.5 162.5 37.5C165.5 37.5 167.8 37.9 169.5 38.6L161 54.5C159.4 54.1 157.8 53.9 156 53.9C149 53.9 145 58.2 145 66.5V91H126V38Z" fill="currentColor"/>
+<path d="M196 37C178.5 37 166 49.5 166 64.5C166 79.5 178.5 92 196 92C204.5 92 211 89 215.5 84V91H234V38H215.5V45C211 40 204.5 37 196 37ZM200 53.5C209 53.5 215.5 58.2 215.5 64.5C215.5 70.8 209 75.5 200 75.5C191 75.5 184.5 70.8 184.5 64.5C184.5 58.2 191 53.5 200 53.5Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
+<path d="M247 21H266V38H281V53H266V70.5C266 75.2 268.5 77.5 274 77.5H281V91.5C277.5 92 273.5 92.2 269.5 92.2C253.5 92.2 247 84.8 247 71.5V53H239V38H247V21Z" fill="currentColor"/>
+<circle cx="297" cy="28" r="10.5" stroke="currentColor" stroke-width="2.4"/>
+<path d="M293.5 33.5V22.5H298C300.3 22.5 301.7 23.7 301.7 25.6C301.7 27.1 300.8 28.2 299.4 28.6L302.1 33.5H299.6L297.2 29H295.7V33.5H293.5ZM295.7 27.2H297.7C298.8 27.2 299.4 26.6 299.4 25.7C299.4 24.8 298.8 24.2 297.7 24.2H295.7V27.2Z" fill="currentColor"/>
+</svg>
+</h1>
+
+<div class="row">
+<p class="statement">We are redrawing our own Q. The new site is coming soon.</p>
+<div class="signup">
+<form id="signup">
+<label class="label" for="email">(Get one note when it is live)</label>
+<div class="field">
+<input id="email" name="email" type="email" required placeholder="you@studio.com" autocomplete="email">
+<button type="submit">Notify me →</button>
+</div>
+</form>
+<p class="thanks" id="thanks" role="status" hidden>Noted. One email, the day it goes live.</p>
+</div>
+</div>
+</main>
+
+<footer>
+<div style="flex:2 1 280px">
+<p class="label">New business</p>
+<a class="mail" href="mailto:hello@qirat.studio">hello@qirat.studio</a>
+</div>
+<div style="flex:1 1 200px">
+<p class="label">Status</p>
+<p style="font-size:16px;line-height:1.4">Still working with clients.<br>Booking spring 2027.</p>
+</div>
+<div class="right" style="flex:1 1 200px;text-align:right">
+<p class="label">Local time</p>
+<p class="clock" id="clock">--:--:--</p>
+</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  var clock = document.getElementById('clock');
+  function tick() {
+    clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  // The form is not connected to a mailing service yet: it only shows the thank-you line.
+  var form = document.getElementById('signup');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    form.hidden = true;
+    document.getElementById('thanks').hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
